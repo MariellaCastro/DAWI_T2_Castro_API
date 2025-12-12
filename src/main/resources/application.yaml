@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: DAWI_T2_Castro_API
+  datasource:
+    url: jdbc:mysql://localhost:3306/bd2_castro
+    username: ${username}
+    password: ${password}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: update
